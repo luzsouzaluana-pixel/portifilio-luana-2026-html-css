@@ -1,19 +1,51 @@
-<DOCTYPE html> <html lang="pt-br" 
-<head> <meta charset="UTF-8"> 
-<meta http-equiv="X-UA-Compatible" content="IE=edge"> 
-<meta name="viewport" content="width=device-width, scale=1.0"> 
-<title>Portifolio</title> <link rel="stylesheet" href="style.css"> 
-</head> <body> <header> <h1><span>Portifólio de Introdução a FrontEnd</span></h1> 
-</header> 
-<main> <h2>Primeiro projeto HTML</h2> 
-<h3 style="text-align:center">Tentando programar</h3> 
-<ul> 
-<li>Comecando com <strong>HTML</strong>;</li> 
-<li>Depois vamos para <strong>CSS</strong>;</li>
-<li>Por ultimo, o <strong>Javasript</strong>.</li> 
-</ul> 
-</main> 
-<img src="https://media2.dev.to/dynamic/image/width=1280,height=720,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fb26tpc3ijt5f5zwub9t8.png"> 
-</body> 
-<footer> <p>Para mais informações, acessar o curso gratuito no <strong> Sujeito Programador</strong> 
-   
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio Front-End</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Meu Portfólio de Front-End</h1>
+        <p>Conhecendo o mundo da programação!</p>
+    </header>
+    <main>
+        <section class="sobre">
+            <h2>Aprendendo a programar em:</h2>
+            <ul>
+                <li>HTML: estrutura das páginas.</li>
+                <li>CSS: cores e estilos.</li>
+                <li>JavaScript: interatividade.</li>
+            </ul>
+        </section>
+        <section class="cartao">
+            <h2>As três tecnologias</h2>
+            <div class="tecnologias">
+                <div class="tecnologia html">
+                    <span>5</span>
+                    <p>HTML</p>
+                </div>
+                <div class="tecnologia css">
+                    <span>3</span>
+                    <p>CSS</p>
+                </div>
+                <div class="tecnologia js">
+                    <span>JS</span>
+                    <p>JavaScript</p>
+                </div>
+            </div>
+            <p class="descricao">
+                Essas ferramentas são essenciais para criar
+                sites modernos, bonitos e funcionais.
+            </p>
+            <button onclick="trocarCor()">Trocar cor</button>
+        </section>
+    </main>
+    <footer>
+        <p>Meu primeiro projeto de Front-End 💗</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
